@@ -1,0 +1,44 @@
+
+# MSIX Packages
+*.msix
+*.msixbundle
+*.appxupload
+
+# Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+project.lock.json
+
+# Node.js
+node_modules/
+npm-debug.log*
+.env
+.env.local
+
+# Build outputs
+AppPackages/
+BundleArtifacts/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+ARM/
+ARM64/
+
+# IDE / Editor
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+
+# OS Generated
+.DS_Store
+Thumbs.db
+desktop.ini

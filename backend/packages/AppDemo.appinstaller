@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AppInstaller
+    xmlns="http://schemas.microsoft.com/appx/appinstaller/2018"
+    Version="1.0.1.0"
+    Uri="http://localhost:3000/packages/AppDemo.appinstaller">
+
+    <MainPackage
+        Name="b72ad8fb-3d87-4b9c-8859-33b682ecf845"
+        Publisher="CN=daila"
+        Version="1.0.1.0"
+        ProcessorArchitecture="x64"
+        Uri="http://localhost:3000/packages/AppDemo_1.0.1.0_x64.msix"/>
+
+    <UpdateSettings>
+        <OnLaunch 
+            HoursBetweenUpdateChecks="0"
+            ShowPrompt="true"
+            UpdateBlocksActivation="true"/>
+        <AutomaticBackgroundTask/>
+        <ForceUpdateFromAnyVersion>true</ForceUpdateFromAnyVersion>
+    </UpdateSettings>
+
+</AppInstaller>
