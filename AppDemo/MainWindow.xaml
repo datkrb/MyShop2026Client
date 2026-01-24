@@ -26,6 +26,13 @@
                        FontSize="48" FontWeight="SemiBold" 
                        Foreground="White" 
                        HorizontalAlignment="Center"/>
+
+            <StackPanel Spacing="10" Background="#30000000" Padding="20" CornerRadius="8">
+                <TextBlock Text="Data Persistence Test" FontWeight="Bold" Foreground="White" HorizontalAlignment="Center"/>
+                <TextBox x:Name="DataInput" PlaceholderText="Enter your name..." Width="300" HorizontalAlignment="Center"/>
+                <Button Content="Save Name" Click="SaveButton_Click" HorizontalAlignment="Center"/>
+                <TextBlock x:Name="StatusText" Foreground="White" HorizontalAlignment="Center" FontSize="20" FontWeight="SemiBold"/>
+            </StackPanel>
         </StackPanel>
     </Grid>
 </Window>

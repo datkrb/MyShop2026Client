@@ -9,7 +9,7 @@
 
   <Identity
     Name="b72ad8fb-3d87-4b9c-8859-33b682ecf845"
-    Publisher="CN=daila"
+    Publisher="CN=ADMIN"
     Version="1.0.1.0" />
 
   <mp:PhoneIdentity PhoneProductId="b72ad8fb-3d87-4b9c-8859-33b682ecf845" PhonePublisherId="00000000-0000-0000-0000-000000000000"/>
